@@ -43,7 +43,7 @@
     "@mantine/spotlight": "workspace:*",
     "@mantine/tiptap": "workspace:*",
     "@tiptap/core": "^2.9.1",
-    "@tiptap/extension-link": "^2.9.1",
+    "@tiptap/extension-link": "^2.10.4",
     "@tiptap/pm": "^2.9.1",
     "@tiptap/react": "^2.9.1",
     "dayjs": "^1.11.13",
